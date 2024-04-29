@@ -45,6 +45,6 @@
 ![image](https://github.com/pknu-wap/2024-1_App1/assets/144558971/0743575d-8cdc-4b61-8e55-c9bfafeda0cb)
 - 사진에 보면 Http 상태 코드 아래 혹은 오른쪽에 적힌 영어가 error 필드에 들어가는 내용
   - 위 사진 순서대로 HTTP STATUS CODE와 error 필드 값
-    - ***HTTP STATUS CODE : 406 / error : RESTRICT_CONTENT_ACCESS)***
-    - ***HTTP STATUS CODE : 404 / error : ERRAND_NOT_FOUND)***
-    -  ***HTTP STATUS CODE : 401 / error : UNAUTHORIZED_ACCESS)***
+    - ***HTTP STATUS CODE : 406   /   error : RESTRICT_CONTENT_ACCESS***
+    - ***HTTP STATUS CODE : 404   /   error : ERRAND_NOT_FOUND***
+    - ***HTTP STATUS CODE : 401   /   error : UNAUTHORIZED_ACCESS***
