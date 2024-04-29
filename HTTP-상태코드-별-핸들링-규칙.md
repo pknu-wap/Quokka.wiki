@@ -34,3 +34,17 @@
   - *header에 토큰이 필요한지 확인*
   - *등 등*
 - 명세서 요구사항에 맞는 요청인데도 실패한다면 백엔드팀에 바로 말해주세영 ~
+
+***
+
+### +Swagger에서 상태코드 확인법
+- http method나 데이터 타입같은건 직관적으로 딱 보면 알거라고 생각함. 근데 Http code와 상세 code에 대해서는 햇갈릴 수 있어서 추가함
+- 정상적인 응답 예시 -> 아래 그림과 같이 200번 http code와 요구한 payload를 담아서 응답함 <br> </br>
+![image](https://github.com/pknu-wap/2024-1_App1/assets/144558971/bc44d854-df53-4cac-a8f4-a6f40ce60714)
+- 비정상적인 응답 예시 <br> </br>
+![image](https://github.com/pknu-wap/2024-1_App1/assets/144558971/0743575d-8cdc-4b61-8e55-c9bfafeda0cb)
+- 사진에 보면 Http 상태 코드 아래 혹은 오른쪽에 적힌 영어가 error 필드에 들어가는 내용
+  - 위 사진 순서대로 HTTP STATUS CODE와 error 필드 값
+    1. HTTP STATUS CODE : 406 / error : RESTRICT_CONTENT_ACCESS)
+    2. HTTP STATUS CODE : 404 / error : ERRAND_NOT_FOUND)
+    3. HTTP STATUS CODE : 401 / error : UNAUTHORIZED_ACCESS)
