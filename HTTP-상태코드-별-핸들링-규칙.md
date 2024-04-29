@@ -1,4 +1,4 @@
-## HTTP 상태코드 별 핸들링 규칙
+## 🚫 HTTP 상태코드 별 핸들링 규칙
 
 ***
 
@@ -37,7 +37,7 @@
 
 ***
 
-### +Swagger에서 상태코드 확인법
+### ➕ Swagger에서 상태코드 확인법
 - http method나 데이터 타입같은건 직관적으로 딱 보면 알거라고 생각함. 근데 Http code와 상세 code에 대해서는 햇갈릴 수 있어서 추가함
 - 정상적인 응답 예시 -> 아래 그림과 같이 200번 http code와 요구한 payload를 담아서 응답함 <br> </br>
 ![image](https://github.com/pknu-wap/2024-1_App1/assets/144558971/bc44d854-df53-4cac-a8f4-a6f40ce60714)
