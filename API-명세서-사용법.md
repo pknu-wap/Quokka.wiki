@@ -5,4 +5,9 @@
 3. 상단 탭의 File -> Import File , 다운 받은 Json 문서 업로드
 
 ![image](https://github.com/pknu-wap/2024-1_App1/assets/144558971/9dd02ae8-a468-4a9b-8ea6-52a03caeeaef)
+
+## Swagger Json 문서
+ - 24/4/30
+     - [api-specification_0.1.json](https://github.com/pknu-wap/2024-1_App1/files/15152263/api-specification_0.1.json)
+
  
