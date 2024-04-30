@@ -2,7 +2,7 @@
 ***
 
 ### 🚌 Git Flow
-- <a href = https://github.com/pknu-wap/2024-1_App1/wiki/Git-Flow> 💡Git Flow </a>
+- <a href = https://github.com/pknu-wap/2024-1_App1/wiki/%F0%9F%92%A1Git-Flow> 💡Git Flow </a>
 - <a href = https://github.com/pknu-wap/2024-1_App1/wiki/%F0%9F%92%A1Issue-Rule> 💡Issue Rule </a>
 - <a href = https://github.com/pknu-wap/2024-1_App1/wiki/%F0%9F%92%A1Branch-Rule> 💡Branch Rule </a>
 - <a href = https://github.com/pknu-wap/2024-1_App1/wiki/%F0%9F%92%A1Commit-Rule> 💡Commit Rule </a>
