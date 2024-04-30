@@ -2,7 +2,6 @@
 <ul>
 
 <li><a href = https://github.com/pknu-wap/2024-1_App1/wiki/Git-Flow#git-flow> Git Flow </a></li>
-
 </ul>
 <h1> 📜 API 문서 </h1>
 <ul>
