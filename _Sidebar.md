@@ -1,4 +1,4 @@
-<h1> 🚌 Git Flow </h1>
+<h1> 🚌 Git Convention </h1>
 <ul>
 
 <li><a href = https://github.com/pknu-wap/2024-1_App1/wiki/Git-Flow> Git Flow </a></li>
