@@ -1,3 +1,4 @@
+### Commit Rule
 ```
 - Init : 프로젝트 생성
 - Feat : 새로운 기능 추가
