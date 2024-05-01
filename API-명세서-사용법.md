@@ -14,5 +14,5 @@
 ### 📗 Swagger Json 문서
  - 24/4/30
      - [api-specification_0.1.json](https://github.com/pknu-wap/2024-1_App1/files/15152263/api-specification_0.1.json)
-
- 
+ - 24/5/1
+     - [api-specification_0.2.json](https://github.com/pknu-wap/2024-1_App1/files/15177155/api-specification_0.2.json)
