@@ -1,3 +1,4 @@
+### Branch Rule
 ```
 <네이밍>
 main, develop →  ex) develop-BE
