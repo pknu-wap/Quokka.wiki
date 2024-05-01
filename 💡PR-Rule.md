@@ -1,3 +1,4 @@
+### PR Rule
 ```
 title : branch name으로 한다.
 description : 템플릿 양식에 맞춰 작성한다.
