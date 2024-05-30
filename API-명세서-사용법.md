@@ -23,3 +23,6 @@
  - 24/5/18
      - [api-specification_1.0.json](https://github.com/pknu-wap/2024-1_App1/files/15363026/api-specification_1.0.json)
      - [api-specification_1.1.json](https://github.com/pknu-wap/2024-1_App1/files/15363060/api-specification_1.1.json)
+ - 24/5/30
+     - [api-specification_1.2.json](https://github.com/pknu-wap/2024-1_App1/files/15499027/api-specification_1.2.json)
+
