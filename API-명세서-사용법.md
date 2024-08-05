@@ -28,6 +28,8 @@
  - 24/6/6
      - [api-specification_2.0.json](https://github.com/user-attachments/files/15604887/api-specification_2.0.json)
      - [api-specification_2.1.json](https://github.com/user-attachments/files/15605205/api-specification_2.1.json)
+ - 24/7/10
+     - [api-specification_3.0.json](https://github.com/user-attachments/files/16503189/api-specification_3.0.json)
 
 
 
